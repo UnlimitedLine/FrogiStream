@@ -9,6 +9,17 @@
   A sleek player for your TV: movies, series and live channels from your own subscription, in a fast Arabic interface.
 </p>
 
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/screenshots/1-home.jpg" width="420"><br>الرئيسية · Home</td>
+    <td align="center"><img src="docs/screenshots/3-series.jpg" width="420"><br>صفحة المسلسل · Series</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/4-movie-details.jpg" width="420"><br>تفاصيل الفيلم · Movie details</td>
+    <td align="center"><img src="docs/screenshots/7-search.jpg" width="420"><br>البحث · Search</td>
+  </tr>
+</table>
+
 ---
 
 > 📱 **لأفضل تجربة، ثبّت تطبيق [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) المجاني على جوالك:** تتحكّم بالشاشة وتكتب وتبحث من الجوال.<br>
