@@ -44,6 +44,12 @@ Sign up in the app and the gift is added to your account automatically while the
 
 **LG:** install the file with LG's Developer Mode.
 
+بعد التثبيت، امسح الرمز الظاهر على الشاشة بجوالك، وأدخل بيانات اشتراكك وحساب FROGI من الجوال، دون كتابة بالريموت.
+After installing, scan the code on the TV with your phone and enter your subscription details and FROGI account there, with no typing on the remote.
+
+> 📱 **لأفضل تجربة، ثبّت تطبيق [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) المجاني على جوالك:** تتحكّم بالشاشة وتكتب وتبحث من الجوال.<br>
+> **For the best experience, install the free [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) app on your phone:** control the TV, type and search from your phone.
+
 ## الباقات · Plans
 
 | | مجاني · Free | بريميوم · Premium | ألترا · Ultra |
@@ -62,7 +68,11 @@ Sign up in the app and the gift is added to your account automatically while the
 | الأعلى تقييمًا · Top rated rows | — | — | ✅ |
 | المكتبة الذكية: صور وقصص بالعربية · Smart library: artwork and Arabic stories | — | — | ✅ |
 | فيلم السهرة · Movie night | — | — | ✅ |
+| اختصارات التصنيفات في الشريط العلوي · Category shortcuts | — | — | ✅ |
 | شاشة توقف سينمائية · Cinematic screensaver | — | — | ✅ |
+
+الاشتراك سنوي ومرتبط بحسابك لا بالشاشة، فباقتك وساعاتك تنتقل معك إلى أي شاشة.
+Plans are yearly and tied to your account, not the TV: your plan and hours follow you to any screen.
 
 ## المميزات · Features
 
