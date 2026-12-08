@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="docs/icon.png" width="128" alt="FROGI STREAM">
 </p>
@@ -5,8 +6,8 @@
 <h1 align="center">FROGI STREAM</h1>
 
 <p align="center">
-  مشغّل أنيق لشاشتك: أفلام ومسلسلات وقنوات مباشرة من اشتراكك، في واجهة عربية سريعة.<br>
-  A sleek player for your TV: movies, series and live channels from your own subscription, in a fast Arabic interface.
+  مشغّل أنيق لشاشتك: أفلام ومسلسلات وقنوات مباشرة من اشتراكك.<br>
+  A sleek player for your TV: movies, series and live channels from your own subscription.
 </p>
 
 <table align="center">
@@ -22,8 +23,8 @@
 
 ---
 
-> 📱 **لأفضل تجربة، ثبّت تطبيق [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) المجاني على جوالك:** تتحكّم بالشاشة وتكتب وتبحث من الجوال.<br>
-> **For the best experience, install the free [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) app on your phone:** control the TV, type and search from your phone.
+> 📱 **لأفضل تجربة، ثبّت تطبيق [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) المجاني على جوالك، واستمتع بمميزات حصرية عند ربطه بمشغّل FROGI STREAM.**<br>
+> **For the best experience, install the free [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) app on your phone and unlock exclusive features when paired with FROGI STREAM.**
 
 ## 🎁 عرض الإطلاق · Launch offer
 
@@ -32,8 +33,9 @@
   <b>3 months of Ultra for free, for the first 100 subscribers.</b>
 </p>
 
-سجّل حسابك في التطبيق، وتُضاف الهدية إلى حسابك تلقائيًا ما دام العرض قائمًا. الهدية مرة واحدة لكل حساب ولكل شاشة.
-Sign up in the app and the gift is added to your account automatically while the offer lasts. One gift per account and per screen.
+سجّل حسابك في التطبيق واحصل على عضوية ألترا لمدة 3 أشهر مجانًا.
+
+Create your account in the app and enjoy 3 months of Ultra membership for free.
 
 ## التحميل · Download
 
@@ -46,16 +48,30 @@ Sign up in the app and the gift is added to your account automatically while the
 
 ## التثبيت · Install
 
-**أندرويد تي في:** ثبّت تطبيق Downloader من متجر الشاشة، واكتب فيه رابط الملف أعلاه، ثم اسمح بالتثبيت من هذا المصدر إذا طلب الجهاز ذلك.
+**أندرويد تي في:**
 
-**إل جي:** يُثبَّت الملف عبر وضع المطوّر (Developer Mode) في شاشات إل جي.
+ثبّت تطبيق Downloader من متجر الشاشة، وأدخل كود التحميل التالي أو رابط الملف أعلاه، ثم اسمح بالتثبيت من هذا المصدر إذا طلب الجهاز ذلك.
 
-**Android TV:** install the Downloader app from the TV's store, enter the file link above, and allow installs from this source if asked.
+**إل جي:**
 
-**LG:** install the file with LG's Developer Mode.
+يُثبّت الملف عبر وضع المطوّر (Developer Mode) في شاشات إل جي.
 
-بعد التثبيت، امسح الرمز الظاهر على الشاشة بجوالك، وأدخل بيانات اشتراكك وحساب FROGI من الجوال، دون كتابة بالريموت.
-After installing, scan the code on the TV with your phone and enter your subscription details and FROGI account there, with no typing on the remote.
+**Android TV:**
+
+Install the Downloader app from your TV's store, enter the download code below or the file link above, and allow installation from this source if prompted.
+
+**LG:**
+
+Install the file using LG's Developer Mode.
+
+<p align="center">
+  <b>كود التحميل · Downloader Code</b><br>
+  <h2 align="center">9151906</h2>
+</p>
+
+بعد التثبيت، امسح الرمز الظاهر على الشاشة بجوالك، وأدخل بيانات اشتراكك وحساب FROGI من الجوال.
+
+After installing, scan the code displayed on your TV with your phone and enter your subscription details and FROGI account information.
 
 ## الباقات · Plans
 
@@ -79,33 +95,47 @@ After installing, scan the code on the TV with your phone and enter your subscri
 | شاشة توقف سينمائية · Cinematic screensaver | — | — | ✅ |
 
 الاشتراك سنوي ومرتبط بحسابك لا بالشاشة، فباقتك وساعاتك تنتقل معك إلى أي شاشة.
+
 Plans are yearly and tied to your account, not the TV: your plan and hours follow you to any screen.
 
 ## المميزات · Features
 
-- **واجهة عربية سريعة** مصمّمة للريموت، وتعمل بالماوس في شاشات إل جي.
-  A fast Arabic interface made for the remote, with pointer support on LG.
+- **واجهة أنيقة مصمّمة بعناية فائقة للحصول على أفضل تجربة سينمائية.**
+
+  An elegant interface meticulously crafted to deliver the ultimate cinematic experience.
+
 - **مكتبتك مرتّبة:** أُضيف حديثًا، والأعلى تقييمًا، ومختارات يومية تتجدد كل يوم.
+
   Your library in order: recently added, top rated, and daily picks that change every day.
+
 - **المكتبة الذكية:** صور عالية الجودة، وعناوين وقصص بالعربية، وتقييمات لكل عمل.
+
   Smart library: high-quality artwork, Arabic titles and stories, and ratings for every title.
+
 - **تنبيهات المباريات:** إشعار بالأهداف وبداية المباريات، وانتقال مباشر إلى القناة الناقلة.
+
   Match alerts: goals and kick-offs, with a jump straight to the channel showing the match.
+
 - **ترجمة تلقائية** للأفلام والمسلسلات.
+
   Automatic subtitles for movies and series.
+
 - **أكمل من حيث توقفت** على أي جهاز من أجهزتك.
+
   Pick up where you left off, on any of your devices.
-- **ملفات شخصية** لكل فرد في البيت.
-  Profiles for everyone at home.
-- **تحكّم من جوالك** بتطبيق [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) المجاني.
-  Control it from your phone with the free [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) app.
+
+- **تحكّم من جوالك واستمتع بمميزات حصرية** عند ربط تطبيق [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) المجاني بمشغّل FROGI STREAM.
+
+  Control your TV from your phone and unlock exclusive features by pairing the free [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) app with FROGI STREAM.
 
 ## ملاحظة · Note
 
 FROGI STREAM مشغّل فقط، ولا يقدّم أي محتوى. تحتاج إلى اشتراك خاص بك لدى مزوّد خدمة. الباقات أعلاه لمزايا التطبيق، لا للمحتوى.
+
 FROGI STREAM is a player only and provides no content. You need your own subscription from a service provider. The plans above are for the app's features, not for content.
 
 ## الخصوصية · Privacy
 
 التفاصيل في [سياسة الخصوصية](https://unlimitedline.github.io/frogi-site/privacy-policy.html) و[حذف الحساب](https://unlimitedline.github.io/frogi-site/delete-account.html).
+
 See the [privacy policy](https://unlimitedline.github.io/frogi-site/privacy-policy.html) and [account deletion](https://unlimitedline.github.io/frogi-site/delete-account.html).
