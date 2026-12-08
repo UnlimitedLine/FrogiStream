@@ -9,10 +9,6 @@
   A sleek player for your TV: movies, series and live channels from your own subscription, in a fast Arabic interface.
 </p>
 
-<p align="center">
-  <img src="docs/banner.png" width="720" alt="FROGI STREAM — Your Home">
-</p>
-
 ---
 
 > 📱 **لأفضل تجربة، ثبّت تطبيق [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) المجاني على جوالك:** تتحكّم بالشاشة وتكتب وتبحث من الجوال.<br>
