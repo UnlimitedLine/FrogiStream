@@ -66,7 +66,7 @@ Install the file using LG's Developer Mode.
 
 <p align="center">
   <b>كود التحميل · Downloader Code</b><br>
-  <h2 align="center">9151906</h2>
+  <h2 align="center">6579471</h2>
 </p>
 
 بعد التثبيت، امسح الرمز الظاهر على الشاشة بجوالك، وأدخل بيانات اشتراكك وحساب FROGI من الجوال.
